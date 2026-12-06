@@ -46,3 +46,12 @@ The objective of this project is to practise basic SQL queries and gain insights
 
 ## Author
 Computer Science Student
+
+Dataset Source
+
+- Original Author: Aung Pyae
+- Source: "Supermarket Sales Dataset – Kaggle" (https://www.kaggle.com/datasets/aungpyaeap/supermarket-sales)
+- Dataset Format: CSV
+- Records: 1,000 transactions
+
+This project uses the dataset for educational and learning purposes. The original dataset is credited to its author.
